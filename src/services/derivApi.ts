@@ -908,6 +908,9 @@ class DerivApiService {
             const sym = this.activeSubscribedSymbol;
             this.send({ ticks: sym, subscribe: 1 });
           }
+        } else if (data.error.code === 'RateLimit') {
+          // Ignore transient tick stream rate limits so bot continues executing without throwing banner
+          return;
         } else if (data.msg_type === 'forget' || data.msg_type === 'forget_all') {
           // Non-fatal cleanup error, ignore
         } else {
