@@ -1,0 +1,150 @@
+- generic [ref=e3]:
+  - complementary "Main navigation" [ref=e4]:
+    - generic [ref=e5]: tacticstool
+    - navigation [ref=e18]:
+      - button "Dashboard" [ref=e20] [cursor=pointer]
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: Contract analysis
+        - button "Matches / Differs" [ref=e30] [cursor=pointer]
+        - button "Even / Odd" [ref=e37] [cursor=pointer]
+        - button "Over / Under" [ref=e45] [cursor=pointer]
+      - generic [ref=e51]:
+        - paragraph [ref=e52]: Market tools
+        - button "Auto Trader" [ref=e53] [cursor=pointer]
+        - button "Market scanner" [ref=e66] [cursor=pointer]
+        - button "Frequency graph" [ref=e74] [cursor=pointer]
+      - button "Support" [ref=e79] [cursor=pointer]
+    - generic [ref=e89]:
+      - paragraph [ref=e90]: Active market
+      - paragraph [ref=e91]: Volatility 100 (1s) Index
+  - generic [ref=e92]:
+    - banner [ref=e93]:
+      - generic [ref=e94]:
+        - paragraph [ref=e96]: Dashboard/Volatility 100 (1s) Index
+        - generic [ref=e97]:
+          - generic [ref=e98]: Feed live
+          - generic [ref=e100]: 1HZ100V
+    - main [ref=e101]:
+      - generic [ref=e102]:
+        - generic [ref=e111]:
+          - heading "Dashboard" [level=1] [ref=e112]
+          - paragraph [ref=e113]: Live market data and every analysis module in one place.
+        - region "System status" [ref=e114]:
+          - generic [ref=e118]:
+            - paragraph [ref=e119]: System
+            - generic [ref=e120]: Online
+          - generic [ref=e127]:
+            - paragraph [ref=e128]: Tick feed
+            - generic [ref=e129]: Connected
+          - generic [ref=e140]:
+            - paragraph [ref=e141]: Market
+            - generic [ref=e142]: Volatility 100 (1s) Index
+        - generic [ref=e143]:
+          - generic [ref=e156]:
+            - generic [ref=e157]:
+              - heading "Autonomous Deriv Auto-Trader" [level=3] [ref=e158]
+              - generic [ref=e159]: Ready to Launch
+            - paragraph [ref=e160]: Execute digit trades on Deriv API automatically without manual intervention. Features Martingale compounding, stop-loss protection, and paper sandbox testing.
+          - button "Configure & Auto-Trade" [ref=e161]
+        - generic [ref=e165]:
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - heading "Live tick feed" [level=2] [ref=e169]
+                - paragraph [ref=e170]: Volatility 100 (1s) Index
+              - generic [ref=e171]:
+                - generic [ref=e172]: 1HZ100V
+                - generic [ref=e173]: Streaming
+            - generic [ref=e175]:
+              - paragraph [ref=e176]: "726.10"
+              - paragraph [ref=e178]:
+                - text: "+0.29"
+                - generic [ref=e181]: up on the last tick
+              - paragraph [ref=e182]: +0.192% over 14 ticks
+            - img "Quote trend over the last 15 ticks, rising" [ref=e185]
+            - generic [ref=e189]:
+              - generic [ref=e190]:
+                - paragraph [ref=e191]: Last digits, newest on the right
+                - generic "Recent tick digits" [ref=e192]:
+                  - generic [ref=e193]: "4"
+                  - generic [ref=e194]: "9"
+                  - generic [ref=e195]: "6"
+                  - generic [ref=e196]: "1"
+                  - generic [ref=e197]: "6"
+                  - generic [ref=e198]: "3"
+                  - generic [ref=e199]: "1"
+                  - generic [ref=e200]: "0"
+              - generic [ref=e201]:
+                - generic [ref=e202]:
+                  - paragraph [ref=e203]: Ticks
+                  - paragraph [ref=e204]: "15"
+                - generic [ref=e205]:
+                  - paragraph [ref=e206]: Rate
+                  - paragraph [ref=e207]: 1.03/s
+          - generic [ref=e209]:
+            - generic [ref=e210]:
+              - generic [ref=e211]:
+                - heading "Digit frequency" [level=2] [ref=e212]
+                - paragraph [ref=e213]: 15 ticks in sample
+              - generic [ref=e214]:
+                - generic [ref=e215]: Most frequent
+                - generic [ref=e217]: Least frequent
+                - generic [ref=e219]: Other digits
+                - generic [ref=e221]: 10% baseline
+            - figure "Digit frequency distribution graph" [ref=e223]:
+              - generic [ref=e225]:
+                - generic [ref=e226]: "13.3"
+                - generic [ref=e229]: "26.7"
+                - generic [ref=e232]: "0.0"
+                - generic [ref=e235]: "6.7"
+                - generic [ref=e238]: "20.0"
+                - generic [ref=e241]: "0.0"
+                - generic [ref=e244]: "13.3"
+                - generic [ref=e247]: "6.7"
+                - generic [ref=e250]: "6.7"
+                - generic [ref=e253]: "6.7"
+              - generic [ref=e256]:
+                - generic [ref=e257]: "0"
+                - generic [ref=e259]: "1"
+                - generic [ref=e261]: "2"
+                - generic [ref=e263]: "3"
+                - generic [ref=e265]: "4"
+                - generic [ref=e267]: "5"
+                - generic [ref=e269]: "6"
+                - generic [ref=e271]: "7"
+                - generic [ref=e273]: "8"
+                - generic [ref=e275]: "9"
+              - generic [ref=e277]: Bars show each digit's share of the sample in percent. The filled circle marks the last tick.
+        - region [ref=e278]:
+          - heading "Analysis modules" [level=2] [ref=e279]
+          - generic [ref=e280]:
+            - button [ref=e281]:
+              - generic [ref=e293]:
+                - paragraph [ref=e294]: Auto-Trader Bot
+                - paragraph [ref=e295]: Autonomous Deriv API bot
+            - button [ref=e298]:
+              - generic [ref=e304]:
+                - paragraph [ref=e305]: Matches / Differs
+                - paragraph [ref=e306]: Digit 1 leads the sample
+            - button [ref=e309]:
+              - generic [ref=e316]:
+                - paragraph [ref=e317]: Even / Odd
+                - paragraph [ref=e318]: Even digits at 53%
+            - button [ref=e321]:
+              - generic [ref=e326]:
+                - paragraph [ref=e327]: Over / Under
+                - paragraph [ref=e328]: Digit 2 trails the sample
+            - button [ref=e331]:
+              - generic [ref=e338]:
+                - paragraph [ref=e339]: Market scanner
+                - paragraph [ref=e340]: Rank all ten markets
+        - generic [ref=e343]:
+          - generic [ref=e344]:
+            - paragraph [ref=e345]: Distribution deviation
+            - paragraph [ref=e346]: "66.67"
+            - paragraph [ref=e347]: Sum of each digit's distance from the 10% baseline. Above 20 means the sample is skewed enough to be worth a closer look.
+          - generic [ref=e348]: Skewed
+    - contentinfo [ref=e350]:
+      - generic [ref=e351]:
+        - paragraph [ref=e352]: Tactical Analysis Tool
+        - paragraph [ref=e353]: © 2026 Statistical analysis for Deriv digit markets
