@@ -489,8 +489,14 @@ class DerivApiService {
 
         if (this.status !== 'error') {
           if (!event.wasClean && event.code !== 1000) {
+            const reasonDetail = event.reason ? `: ${event.reason}` : '';
+            const isCode1008 = event.code === 1008;
             this.emitError(
-              `Deriv Options WebSocket closed unexpectedly (Code ${event.code}${event.reason ? `: ${event.reason}` : ''}). Reconnect to refresh OTP.`
+              `Deriv WebSocket closed (Code ${event.code}${reasonDetail}). ${
+                isCode1008
+                  ? 'Deriv session token rate-limit or expired OTP. Click Reconnect below to refresh your OTP token.'
+                  : 'Please reconnect to refresh your session.'
+              }`
             );
             this.setStatus('error');
           } else {
